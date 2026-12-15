@@ -35,3 +35,7 @@ loguru
 sentence-transformers
 
 #  uv pip install -r requirements.txt
+# Additional backend dependencies
+langchain-classic
+langchain-text-splitters
+transformers
