@@ -60,7 +60,7 @@ const MedicalAssistant = () => {
     const alertTimerRef = useRef(null);
 
     // API Configuration — backend remains unchanged
-    const API_BASE_URL = "http://localhost:8000";
+    const API_BASE_URL = "https://ai-medical-chatbot-api-kl3i.onrender.com";
     const ASK_ENDPOINT = "/ask/";
     const UPLOAD_ENDPOINT = "/upload_pdfs/";
 
