@@ -1,41 +1,33 @@
+
 # Web Framework
 fastapi
 uvicorn[standard]
-python-multipart  # for file uploads
+python-multipart
 
-# LangChain & Ecosystem
+# LangChain Ecosystem
 langchain
 langchain-community
 langchain-core
+langchain-classic
+langchain-text-splitters
 langchain-groq
 
-# Vectorstore
-# chromadb
+# Vector Database
 pinecone
 
-# Embeddings
-# sentence-transformers
-# langchain-google-generative-ai
+# Google Gemini (Embeddings)
 langchain-google-genai
-langchain_huggingface
-# PDF Parsing
-PyPDF  # backend for PyPDFLoader via langchain_community
+
+# PDF Processing
+PyPDF
 
 # Environment Variables
 python-dotenv
 
-# Typing & Utilities
+# Utilities
 pydantic
 requests
 tqdm
 
-# Logging (optional but recommended)
+# Logging
 loguru
-
-sentence-transformers
-
-#  uv pip install -r requirements.txt
-# Additional backend dependencies
-langchain-classic
-langchain-text-splitters
-transformers
